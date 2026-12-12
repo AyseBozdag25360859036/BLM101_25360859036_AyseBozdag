@@ -1,7 +1,7 @@
 # BLM101_25360859036_AyseBozdag
 * Ad Soyad: **Ayşe Bozdağ**
 * Öğrenci Numarası: **25360859036**
-* Bölüm: Bilgisayar Mühendisliği
+* Bölüm: **Bilgisayar Mühendisliği**
 
 # Proje Konusu
 Görsel Veri Temsili ve Piksel Sanatı (Metin tabanlı P3 PPM formatında görüntü matrisi ve piksel tabanlı görsel üretimi)
